@@ -3,3 +3,5 @@ The theme used for our project is Kids Camp by Catch Themes. It is a moderately 
 <p align="center">
 <img src="https://i0.wp.com/themes.svn.wordpress.org/kids-camp/1.2/screenshot.png?w=572&strip=all">
 </p>
+
+Theme URL: https://catchthemes.com/themes/kids-camp/
