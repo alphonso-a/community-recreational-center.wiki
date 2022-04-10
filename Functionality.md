@@ -1,0 +1,12 @@
+### Queries and Plugins
+
+The website is powered by multiple queries and plugins to provide customized user output. 
+
+#### Homepage
+
+The homepage is consists of two queries and one plugin:
+
+##### Queries
+
+1. A custom query used to display the most recently-posted upcoming event as well as a link to its details. The custom query returns the first post with an event date greater than the current date. If there are no upcoming
+
