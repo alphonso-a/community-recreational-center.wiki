@@ -16,3 +16,10 @@ The homepage is consists of two queries and one plugin:
 
 1. The 'Login Logout Register Menu' plugin was used to display custom links via the navbar to login, logout and register to the website. These custom links would only display if certain criteria were met.
 
+#### Sidebar
+
+The sidebar consisted of one plugin.
+
+##### Plugins
+
+1. The 'Posts in Sidebar' plugin was used as widget to display all posts, including posts from custom post types, in the sidebar.
