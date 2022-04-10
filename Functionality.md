@@ -8,5 +8,7 @@ The homepage is consists of two queries and one plugin:
 
 ##### Queries
 
-1. A custom query used to display the most recently-posted upcoming event as well as a link to its details. The custom query returns the first post with an event date greater than the current date. If there are no upcoming
+1. A custom query used to display the most recently-posted upcoming event as well as a link to its details. The custom query returns the first post with an event date greater than the current date. If there are no upcoming events (the query results are empty), the homepage output would notify the user as such.
+
+2. The default query was edited to display three of the four custom post types (game, routine, event) as well as regular posts on the homepage. 
 
