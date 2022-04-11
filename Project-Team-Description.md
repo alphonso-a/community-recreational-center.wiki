@@ -17,6 +17,7 @@ Alphonso Balbosa-Armour
 * creation of pages, dynamic menus and breadcrumbs.
 * creation of register, log-in, log-out custom links.
 * hosting and deployment of website.
+* site documentation
 
 David Kirton
 * design of login page.
