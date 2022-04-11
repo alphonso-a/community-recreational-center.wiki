@@ -24,5 +24,6 @@ David Kirton
 * creation of register, log-in, log-out custom links.
 * Theme selection and domain description
 * site documentation
+* Live search
 
 Joshua Gouveia
