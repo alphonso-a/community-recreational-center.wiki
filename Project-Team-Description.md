@@ -2,20 +2,22 @@ Our project consisted of four team members, Nickal Winter, Alphonso Balbosa-Armo
 Our contributions are as follows:
 
 Nickal Winter
-* design of archive-post pages
-* design of single-post pages
-* creation of custom post types
-* creation of posts
-* creation of pages
+* design of archive-post pages.
+* design of single-post pages.
+* creation of custom post types.
+* creation of user roles.
+* creation of posts.
+* creation of pages.
 
 Alphonso Balbosa-Armour
-* design of home page
-* design of archive-post pages
-* design of single-post pages
-* creation of pages
-* creation of
-
+* design of home page.
+* design of archive-post pages.
+* design of single-post pages.
+* design of sidebar.
+* creation of pages, dynamic menus and breadcrumbs.
+* creation of register, log-in, log-out custom links.
 
 David Kirton
+* design of login page.
 
 Joshua Gouveia
