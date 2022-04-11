@@ -16,6 +16,7 @@ Alphonso Balbosa-Armour
 * design of sidebar.
 * creation of pages, dynamic menus and breadcrumbs.
 * creation of register, log-in, log-out custom links.
+* hosting and deployment of website.
 
 David Kirton
 * design of login page.
