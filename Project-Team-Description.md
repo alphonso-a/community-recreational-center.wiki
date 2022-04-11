@@ -22,6 +22,6 @@ Alphonso Balbosa-Armour
 David Kirton
 * design of login page.
 * creation of register, log-in, log-out custom links.
-* Theme selection and description
+* Theme selection and domain description
 
 Joshua Gouveia
