@@ -21,5 +21,6 @@ Alphonso Balbosa-Armour
 
 David Kirton
 * design of login page.
+* creation of register, log-in, log-out custom links.
 
 Joshua Gouveia
