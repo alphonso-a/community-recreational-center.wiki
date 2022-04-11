@@ -18,12 +18,19 @@ The homepage is consists of two queries and one plugin:
 
 #### Sidebar
 
-The sidebar consisted of one plugin.
+The sidebar consists of one plugin:
 
 ##### Plugins
 
 1. The 'Posts in Sidebar' plugin was used as widget to display all posts, including posts from custom post types, in the sidebar.
 
+#### Comments Page
+
+The comments page consists of one query:
+
+##### Queries
+
+1. A comments query which displays the comments the user has submitted to all posts types.
 
 ### User Roles:
 
