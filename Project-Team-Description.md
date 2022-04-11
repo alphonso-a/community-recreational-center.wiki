@@ -23,5 +23,6 @@ David Kirton
 * design of login page.
 * creation of register, log-in, log-out custom links.
 * Theme selection and domain description
+* site documentation
 
 Joshua Gouveia
