@@ -1,1 +1,0 @@
-The website is intended to invite anyone, from any age group to participate in
