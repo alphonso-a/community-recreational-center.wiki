@@ -1,7 +1,7 @@
 Our website's sitemap is as follows:
-* About Us
-> * Our History
-> > * Our Founders
+* About Us: a description of the community recreational center as well as its goals.
+> * Our History: a short synopsis of the community recreational center's history from conception to present.
+> > * Our Founders: founding members of the community recreational center.
 * Privacy Policy
 * Events: an archive containing the all posts from the custom post type, events.
 * Facilities : an archive containing the all posts from the custom post type, facilities.
