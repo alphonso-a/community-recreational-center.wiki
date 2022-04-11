@@ -27,3 +27,4 @@ David Kirton
 * Live search
 
 Joshua Gouveia
+* Live search
