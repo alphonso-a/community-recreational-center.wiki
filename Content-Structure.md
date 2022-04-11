@@ -3,6 +3,7 @@ Our website's sitemap is as follows:
 > * Our History: a short synopsis of the community recreational center's history from conception to present.
 > > * Our Founders: founding members of the community recreational center.
 * Privacy Policy
+* Comments: a page holding user-generated comments.
 * Events: an archive containing the all posts from the custom post type, events.
 * Facilities : an archive containing the all posts from the custom post type, facilities.
 * Games : an archive containing the all posts from the custom post type, games.
