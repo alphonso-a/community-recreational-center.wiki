@@ -35,3 +35,7 @@ The comments page consists of one query:
 ### User Roles:
 
 Four user roles were added to the website, Event Moderator, Event Sponsor and Facility Moderator. The event and facility moderators are granted full permissions with respect to each of their custom post types, event and facility. The Event Sponsor has additional permissions from its moderator counterpart, with extra permissions provided to edit, create and delete regular posts.
+
+### Search:
+
+The search functionality was fully implemented and facilitates instant search results.
