@@ -4,7 +4,7 @@ The website is powered by multiple queries and plugins to provide customized use
 
 #### Homepage
 
-The homepage is consists of two queries and one plugin:
+The homepage is consists of two queries:
 
 ##### Queries
 
