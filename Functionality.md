@@ -12,10 +12,6 @@ The homepage is consists of two queries and one plugin:
 
 2. The default query was edited to display three of the four custom post types (game, routine, event) as well as regular posts on the homepage.
 
-##### Plugins
-
-1. The 'Login Logout Register Menu' plugin was used to display custom links via the navbar to login, logout and register to the website. These custom links would only display if certain criteria were met.
-
 #### Sidebar
 
 The sidebar consists of one plugin:
